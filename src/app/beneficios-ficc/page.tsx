@@ -105,6 +105,40 @@ const aliados: { name: string; tagline?: string; body: ReactNode }[] = [
       </>
     ),
   },
+  {
+    name: "Krystal Grand Los Cabos",
+    body: (
+      <>
+        <h3>Cómo reservar</h3>
+        <p>
+          <a
+            href="https://es.krystalgrand-loscabos.com/bookcore/availability/krystalcabos/2026-12-09/2026-12-13/?cp=FICCLC26"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Link para reservar
+          </a>
+        </p>
+      </>
+    ),
+  },
+  {
+    name: "Tropicana",
+    body: (
+      <>
+        <h3>Cómo reservar</h3>
+        <p>
+          <a
+            href="https://www.hilton.com/es/book/reservation/deeplink/?ctyhocn=SJDTLUP&arrivaldate=2026-12-09&departuredate=2026-12-10&flexibleDates=true&numAdults=1&numChildren=0&numRooms=1&roomTypeCode=K1L,D2&srpCodes=FICCL"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Link para reservar
+          </a>
+        </p>
+      </>
+    ),
+  },
 ];
 
 export default function BeneficiosFICC() {

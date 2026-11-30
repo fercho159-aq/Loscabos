@@ -884,6 +884,7 @@ export const peliculas2026: Pelicula2026[] = [
     "duration": "12’",
     "synopsis": "Desde Cali, la voz de Nidia Góngora, una apacible timbiquireña, desata un arrullo musical que cautiva al mundo. Fusionando la vitalidad de la ciudad con la riqueza de Timbiquí, Nidia, embajadora de tradiciones, llena el planeta con su esencia cultural, creando un eco vibrante desde el corazón de la metrópoli.",
     "image": "/images/seleccion-oficial-2026/la-mamuncia-still.jpg",
+    "poster": "/images/seleccion-oficial-2026/la-mamuncia-poster.jpg",
     "trailerUrl": "https://youtu.be/48ehzYIBwJY?si=UduXpeBHeimk3d85"
   },
   {
