@@ -3,6 +3,7 @@ import localFont from "next/font/local";
 import Script from "next/script";
 import "./globals.css";
 import { FestivalJsonLd } from "@/components/seo/JsonLd";
+import LangRuntime from "@/components/LangRuntime";
 import FilmGrainLazy from "@/components/three/FilmGrainLazy";
 
 const inter = localFont({
@@ -81,6 +82,12 @@ export const metadata: Metadata = {
   },
 };
 
+// Antes de pintar: idioma por ?lang= o el último elegido. En inglés carga el diccionario
+// de forma síncrona (antes de hidratar) y oculta la página hasta traducirla (máx. 3 s).
+const langScript = `(function(){try{var q=new URLSearchParams(location.search).get("lang"),s=null;try{s=localStorage.getItem("ficc-lang")}catch(e){}
+var l=q==="en"||q==="es"?q:s;if(q==="en"||q==="es"){try{localStorage.setItem("ficc-lang",q)}catch(e){}}
+if(l==="en"&&!/^\\/(admin|demo)/.test(location.pathname)){var d=document.documentElement;d.lang="en";d.classList.add("i18n-pending");setTimeout(function(){d.classList.remove("i18n-pending")},3000);document.write('<script src="/i18n/en.js"><\\/script>')}}catch(e){}})()`;
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -88,9 +95,13 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="es" suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: langScript }} />
+      </head>
       <body suppressHydrationWarning
         className={`${inter.variable} antialiased`}
       >
+        <LangRuntime />
         {children}
         <FestivalJsonLd />
         <FilmGrainLazy />

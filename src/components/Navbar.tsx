@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import LangToggle from "./LangToggle";
 import SubscribeCTA from "./SubscribeCTA";
 
 type NavItem = {
@@ -86,6 +87,8 @@ export default function Navbar() {
         description="Recibe noticias, programación y novedades del FICC Los Cabos."
         className="nav-cta hidden xl:inline-flex"
       />
+
+      <LangToggle />
 
       {/* Mobile hamburger */}
       <button
