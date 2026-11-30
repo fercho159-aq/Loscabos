@@ -1,7 +1,7 @@
 // Agenda del preview /programacion-2026-preview.
 //
 // Fuente: programa final del doc "SitioWeb_FICC2026" (comentarios de Mafer del
-// 25-nov-2026), que sustituye al FICCLosCabos_Programa.pdf del 10-nov. En las descripciones, `**x**` es negrita,
+// 25 al 28-nov-2026), que sustituye al FICCLosCabos_Programa.pdf del 10-nov. En las descripciones, `**x**` es negrita,
 // `*x*` itálica, "\n" salto de renglón y "\n\n" párrafo aparte.
 
 /**
@@ -176,7 +176,7 @@ export const agenda2026: AgendaDay[] = [
         },
         {
           id: "2026-12-10-rosenbaum",
-          time: "11:30 – 12:00 hrs",
+          time: "11:30 – 11:55 hrs",
           title: keynote(
             "Keynote",
             "Shaping the Next Wave of Creative Convergence",
@@ -189,7 +189,7 @@ export const agenda2026: AgendaDay[] = [
         },
         {
           id: "2026-12-10-segoviano",
-          time: "12:00 – 12:30 hrs",
+          time: "11:55 – 12:20 hrs",
           title: keynote(
             "Keynote",
             "Filmar en México: el territorio como infraestructura de producción",
@@ -203,15 +203,14 @@ export const agenda2026: AgendaDay[] = [
         {
           id: "2026-12-10-cameron-winter",
           time: "12:30 – 13:45 hrs",
-          title: titled("Proyección + Q&A", "Cameron Winter At Carnegie Hall"),
+          title: titled("Proyección", "Cameron Winter At Carnegie Hall"),
           subtitle: "Dir. Paul Thomas Anderson · Estados Unidos · 2026 · 71´",
-          description: "Q&A",
           location: SALA_8,
           href: PELICULA("cameron-winter-at-carnegie-hall"),
         },
         {
           id: "2026-12-10-dolores-heredia",
-          time: "13:45 – 14:10 hrs",
+          time: "13:40 – 14:10 hrs",
           title: plain("Homenaje — Dolores Heredia"),
           description:
             "FICCLosCabos 2026 rinde homenaje a Dolores Heredia, una de las actrices más representativas del cine mexicano contemporáneo. Presentado por **José María Yazpik**, este encuentro celebrará su trayectoria artística a través de una retrospectiva audiovisual de su vida y obra, recordando algunos de los momentos más significativos de su carrera y su vínculo con Baja California Sur",
@@ -240,9 +239,9 @@ export const agenda2026: AgendaDay[] = [
           location: TROPICANA,
         },
         {
-          id: "2026-12-10-dj-set",
+          id: "2026-12-10-shamans",
           time: "16:35 – 17:35 hrs",
-          title: plain("DJ Set"),
+          title: titled("Showcase musical", "Shamans"),
           location: TROPICANA,
         },
       ]),
@@ -363,13 +362,23 @@ export const agenda2026: AgendaDay[] = [
         {
           id: "2026-12-11-panel-media-pimienta",
           time: "16:00 – 16:30 hrs",
-          title: plain("Panel Media Coalition + Pimienta Films"),
+          title: [
+            line(
+              t("Panel — "),
+              i("Más allá del mercado: Los festivales como laboratorios de coproducción"),
+              t(" | Nicolás Celis · Fundador de Pimienta Films y Daniela Mujica · Productora canadiense de "),
+              i("Insectario"),
+            ),
+          ],
+          description:
+            "Presentado por Coalition M·É·D·I·A·\n\nEn un panorama global cada vez más concentrado, los festivales siguen siendo el espacio vital donde nacen las alianzas independientes más arriesgadas. A través de la experiencia concreta de *Insectario* entre México y Canadá, esta mesa explora los retos y oportunidades de la coproducción transnacional, cómo potenciar la vocación de industria de los festivales y cómo construir proyectos que echen raíz en sus comunidades",
+          href: EVENTO("panel-mas-alla-del-mercado"),
           location: JW_ANFITEATRO,
         },
         {
-          id: "2026-12-11-shamans",
+          id: "2026-12-11-dj-set",
           time: "16:30 – 17:30 hrs",
-          title: titled("Showcase musical", "Shamans"),
+          title: plain("DJ Set"),
           location: JW_ANFITEATRO,
         },
       ]),
@@ -429,7 +438,7 @@ export const agenda2026: AgendaDay[] = [
         },
         {
           id: "2026-12-12-panel-next-worlds",
-          time: "11:30 – 12:05 hrs",
+          time: "11:30 – 12:00 hrs",
           title: titled(
             "Panel",
             "Next World’s: El storytelling como herramienta para la construcción de cultura y nuevos mundos",
@@ -457,7 +466,7 @@ export const agenda2026: AgendaDay[] = [
           time: "12:30 – 14:20 hrs",
           title: titled("Proyección + Q&A", "Sentimental"),
           subtitle: "Dir. Cesc Gay · España · 2020 · 82´",
-          description: "**Q&A con Griselda Siciliani**",
+          description: "**Q&A** con **Griselda Siciliani**. Entrevista por **Marion Cortina**, curadora de contenido y locutora",
           location: SALA_8,
           href: EVENTO("sentimental"),
         },
@@ -502,7 +511,7 @@ export const agenda2026: AgendaDay[] = [
         },
         {
           id: "2026-12-12-next-wave",
-          time: "16:45 – 17:30 hrs",
+          time: "16:45 – 17:20 hrs",
           title: titled("Panel", "The Next Wave: Emerging Filmmakers"),
           description:
             "Presentado por **Salomon**\nCineastas participantes: **Natalia León, Mariana Mendívil, Diego Gaxiola, Karla Condado, Leo Aguirre, Amandine Thomas, Gabriela Ortega, Federico Luis, Eduardo Braun, Josefina Montino y Martín André**\n\nConoce a los 11 cineastas emergentes de América Latina que forman parte de The Next Wave, un programa dedicado a impulsar nuevas voces del cine latinoamericano. En su presentación oficial, descubriremos a los talentos seleccionados y sus perspectivas creativas. Moderado por **Carlos López Estrada**, cineasta y fundador de Antigravity Academy",
@@ -528,7 +537,7 @@ export const agenda2026: AgendaDay[] = [
           id: "2026-12-12-fiesta-cierre",
           time: "22:30 – 01:00 hrs",
           title: plain("Fiesta de Cierre"),
-          description: "Rulo DJ Set",
+          description: "Showcase musical",
           location: "Suelo Sur",
         },
       ]),
@@ -543,8 +552,9 @@ export const agenda2026: AgendaDay[] = [
           id: "2026-12-13-aire-libre",
           time: "18:30 – 20:00 hrs",
           title: titled("Proyección al aire libre", "La Baja Inspira"),
+          // El "\n\n" final deja un renglón en blanco antes de la sede (pedido de Mafer).
           description:
-            "Proyección *La Baja Inspira* en alianza con **Cine Club Documental Los Cabos**\n\n**Surgencia**\nDir. Alejandro Montalvo · México · 2024 · 77´\n\n**My Blue Whale Family**\nDir. Hugh Pearson · México · 2025 · 55´",
+            "Proyección *La Baja Inspira* en alianza con **Cine Club Documental Los Cabos**\n\n**Surgencia**\nDir. Alejandro Montalvo · México · 2024 · 77´\n\n**My Blue Whale Family**\nDir. Hugh Pearson · México · 2025 · 55´\n\n",
           location: "Plaza Mijares, San José del Cabo",
           href: LBI,
         },

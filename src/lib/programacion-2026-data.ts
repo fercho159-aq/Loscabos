@@ -488,7 +488,7 @@ export const eventos2026: Evento[] = [
     accent: "#960942",
     body: [
       "Julio (Javier Cámara) y Ana (Griselda Siciliani) hace más de quince años que están juntos. Forman una pareja que ya no se mira ni se toca, y que ha hecho del combate diario la esencia de su relación. Esta noche Ana ha invitado a casa a sus vecinos del piso de arriba, Salva (Alberto San Juan) y Laura (Belén Cuesta), una pareja más joven que ellos, amable y simpática, pero cuyos “ruidos” se han convertido en una molestia para Julio y Ana... ¿o quizás en un estímulo? Los vecinos les harán una inusual y sorprendente propuesta que convertirá la velada en una experiencia catártica para el matrimonio... Adaptación cinematográfica de 'Los vecinos de arriba', la obra teatral debut de Cesc Gay.",
-      "Q&A con Griselda Siciliani.",
+      "Q&A con Griselda Siciliani. Entrevista por Marion Cortina, curadora de contenido y locutora.",
     ],
     groups: [
       {
@@ -649,6 +649,54 @@ export const eventos2026: Evento[] = [
             name: "Isabel Gil",
             image: "/images/programacion-2026/personas/isabel-gil.jpg",
             meta: "Moderadora · Directora de Relaciones Culturales y Jefa de Artes para el British Council en México",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "panel-mas-alla-del-mercado",
+    title: "Panel — *Más allá del mercado: Los festivales como laboratorios de coproducción*",
+    cardTitle: "Panel — Más allá del mercado",
+    venue: "JW Marriott Los Cabos, ubicado en Puerto Los Cabos · Anfiteatro",
+    credit:
+      "Nicolás Celis · Fundador de Pimienta Films y Daniela Mujica · Productora canadiense de Insectario",
+    image: "/images/programacion-2026/panel-mas-alla-del-mercado.jpg",
+    imageAlt: "Una polilla de alas rojas posada sobre una mano bajo una lámpara",
+    accent: "#960942",
+    body: [
+      "Presentado por Coalition M·É·D·I·A·",
+      "En un panorama global cada vez más concentrado, los festivales siguen siendo el espacio vital donde nacen las alianzas independientes más arriesgadas. A través de la experiencia concreta de Insectario entre México y Canadá, esta mesa explora los retos y oportunidades de la coproducción transnacional, cómo potenciar la vocación de industria de los festivales y cómo construir proyectos que echen raíz en sus comunidades.",
+    ],
+    presentedLabel: "En colaboración con",
+    presentedBy: [
+      {
+        name: "Pimienta Films",
+        logo: "/images/programacion-2026/logos/pimienta-films.png",
+        width: 383,
+        height: 185,
+      },
+      {
+        name: "Coalition M·É·D·I·A·",
+        logo: "/images/programacion-2026/logos/coalition-media.png",
+        width: 362,
+        height: 90,
+      },
+    ],
+    groups: [
+      {
+        title: "Participan",
+        layout: "bio",
+        people: [
+          {
+            name: "Nicolás Celis",
+            image: "/images/programacion-2026/personas/nico-celis.jpg",
+            meta: "Fundador de Pimienta Films",
+          },
+          {
+            name: "Daniela Mujica",
+            image: "/images/programacion-2026/personas/daniela-mujica.jpg",
+            meta: "Productora canadiense de Insectario",
           },
         ],
       },
