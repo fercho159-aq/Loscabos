@@ -39,7 +39,7 @@ export const programaCine2026: DiaPrograma[] = [
           c("Hasta pronto", "Dir. Jennifer Skarbnik López • México • 2025 • 14’"),
         ],
       }),
-      f("16:00", "Sala 5", "The Next Wave — Emerging Filmmakers", "Programa 1 + Q&A • 83’", {
+      f("16:00", "Sala 5", "The Next Wave — Emerging Filmmakers", "Programa 1 • 83’", {
         films: [
           c("Albatross", "Dir. Amandine Thomas • Estados Unidos, México • 2026 • 14’"),
           c("Circo de Loy", "Dir. Diego Gaxiola • España, México • 2026 • 15’"),
@@ -50,7 +50,7 @@ export const programaCine2026: DiaPrograma[] = [
       }),
       f("17:15", "Sala 3", "Seis meses en el edificio rosa con azul + Q&A", "Dir. Bruno Santamaría Razo • México, Brasil, Dinamarca • 2026 • 104’"),
       f("18:00", "Sala 2", "La peluca + Q&A", "Dir. Emiliano Rocha Minter • México • 2026 • 65’"),
-      f("18:00", "Sala 5", "The Next Wave — Emerging Filmmakers", "Programa 2 + Q&A • 70’", {
+      f("18:00", "Sala 5", "The Next Wave — Emerging Filmmakers", "Programa 2 • 70’", {
         films: [
           c("Memoria de un cuerpo desplazado", "Dir. Mariana Mendivil • México • 2024 • 10’"),
           c("Para los contrincantes", "Dir. Federico Luis • México, Chile, Francia, Reino Unido • 2026 • 15’"),
@@ -100,7 +100,7 @@ export const programaCine2026: DiaPrograma[] = [
       }),
       f("17:00", "Sala 2", "Los Mariachis Perdidos + Q&A", "Dir. Francisco Ohem • México • 2026 • 80’"),
       f("17:00", "Sala 3", "Los Nuevos + Q&A", "Dir. Rodrigo Plá • México, España • 2026 • 80’"),
-      f("17:30", "Sala 5", "Frequencies of Now", "Programa 3 + Q&A • 108’", {
+      f("17:00", "Sala 5", "Frequencies of Now", "Programa 3 + Q&A • 108’", {
         films: [
           c("Nara", "Dir. Mikhail Borisov • Federación Rusa • 2026 • 7’"),
           c("Weird and Wired", "Dir. Eliza Swanson Cooney • Reino Unido • 2026 • 12’"),
@@ -127,7 +127,7 @@ export const programaCine2026: DiaPrograma[] = [
       f("12:00", "Sala 8", "La Baja Inspira", "Programa 1 + Q&A • 102’", {
         films: [c("Ángeles FC", "Dir. Roberto Ortiz • México • 2025 • 102’")],
       }),
-      f("12:00", "Sala 2", "La Baja Inspira", "Programa 2 + Q&A • 87’", {
+      f("12:00", "Sala 4", "La Baja Inspira", "Programa 2 + Q&A • 87’", {
         films: [
           c("Surgencia", "Dir. Alejandro Montalvo • México • 2024 • 77’"),
           c("Recuerdos Profundos", "Dir. Rafael Quiroga • México • 2024 • 10’"),
@@ -140,7 +140,10 @@ export const programaCine2026: DiaPrograma[] = [
           c("Tajé", "Dir. Ángel Linares • México • 2026 • 24’"),
         ],
       }),
-      f("12:00", "Sala 4", "La Baja Inspira", "Programa 4 + Q&A • 105’", {
+      f("12:00", "Sala 2", "Heil Jupiter!", "Dir. Carlos Reygadas • México, Polonia, Portugal, Noruega, Suecia • 2026 • 156’"),
+      f("12:00", "Sala 3", "Zoé: Memorex + Rexsexex y más", "Dir. Rodrigo Guardiola • México • 2026 • 182’", { pelicula: "memorex-rexsexex-y-mas" }),
+      f("14:30", "Sala 5", "Iron Boy", "Dir. Louis Clichy • Francia, Bélgica • 2026 • 90’"),
+      f("14:45", "Sala 2", "La Baja Inspira", "Programa 4 + Q&A • 105’", {
         films: [
           c("BAJA VIVA", "Dir. Cristian Cortizo Perez • México • 2026 • 42’"),
           c("Fiesta en la misión", "Dir. Alexandra Hernandez Borja • México • 2025 • 38’"),
@@ -148,7 +151,9 @@ export const programaCine2026: DiaPrograma[] = [
           c("In Praise of Shadows", "Dir. Minori Murakami, Zoren Gold • México • 2026 • 10’"),
         ],
       }),
-      f("12:00", "Sala 3", "La Baja Inspira", "Programa 5 + Q&A • 106’", {
+      f("15:00", "Sala 4", "Love Lessons", "Dir. Martin Provost • Francia, Bélgica • 2026 • 114’"),
+      f("15:00", "Sala 8", "Rehearsals for a Revolution", "Dir. Pegāh Āhangarāni • Irán • 2026 • 95’"),
+      f("15:30", "Sala 3", "La Baja Inspira", "Programa 5 + Q&A • 106’", {
         films: [
           c("Oro Rojo", "Dir. Jesús Salazar • México • 2026 • 37’"),
           c("La Ventana: Una Historia de Baja California Sur contada desde el canal de Isla Cerralvo", "Dir. Alonso I. Rodríguez de la Parra • México • 2026 • 34’"),
@@ -157,11 +162,6 @@ export const programaCine2026: DiaPrograma[] = [
           c("Rata Canguro de San Quintín: 100 años de resiliencia", "Dir. Terra Peninsular • México • 2025 • 10’"),
         ],
       }),
-      f("14:15", "Sala 2", "Heil Jupiter!", "Dir. Carlos Reygadas • México, Polonia, Portugal, Noruega, Suecia • 2026 • 156’"),
-      f("14:30", "Sala 5", "Iron Boy", "Dir. Louis Clichy • Francia, Bélgica • 2026 • 90’"),
-      f("15:00", "Sala 3", "Zoé: Memorex + Rexsexex y más", "Dir. Rodrigo Guardiola • México • 2026 • 182’", { pelicula: "memorex-rexsexex-y-mas" }),
-      f("15:00", "Sala 4", "Love Lessons", "Dir. Martin Provost • Francia, Bélgica • 2026 • 114’"),
-      f("15:00", "Sala 8", "Rehearsals for a Revolution", "Dir. Pegāh Āhangarāni • Irán • 2026 • 95’"),
       f("16:30", "Sala 5", "I Deserve a Lover Whose Every Rise Sets Fiery Dooms Raging Across the Skies", "Dir. Mani Haghighi • Irán • 2026 • 76’"),
       // En el doc venían después de Nuisance Bear (18:30); van por hora.
       f("17:00", "Sala 8", "Wishful Thinking", "Dir. Graham Parkes • Estados Unidos • 2026 • 90’"),
@@ -172,6 +172,64 @@ export const programaCine2026: DiaPrograma[] = [
       f("19:15", "Sala 2", "Santitos", "Dir. Alejandro Springall • México • 1999 • 110’"),
       f("19:15", "Sala 8", "The Only Living Pickpocket in New York", "Dir. Noah Segan • Estados Unidos • 2026 • 88’"),
       f("19:45", "Sala 4", "Nina Roza", "Dir. Geneviève Dulude-De Cells • Bélgica, Bulgaria, Canadá, Italia • 2026 • 103’"),
+    ],
+  },
+  {
+    id: "lunes",
+    label: "Lunes 14 de diciembre",
+    funciones: [
+      f("18:00", "Sala 3", "Los Mariachis Perdidos + Q&A", "Dir. Francisco Ohem • México • 2026 • 80’"),
+      f("18:00", "Sala 2", "La Baja Inspira", "Programa 1 + Q&A • 102’", {
+        films: [c("Ángeles FC", "Dir. Roberto Ortiz • México • 2025 • 102’")],
+      }),
+      f("19:45", "Sala 3", "Odisea Nacional + Q&A", "Dir. Mariano Rentería • México • 2026 • 100’"),
+      f("20:15", "Sala 2", "La peluca", "Dir. Emiliano Rocha Minter • México • 2026 • 65’"),
+    ],
+  },
+  {
+    id: "martes",
+    label: "Martes 15 de diciembre",
+    funciones: [
+      f("18:00", "Sala 3", "La Baja Inspira", "Programa 2 + Q&A • 87’", {
+        films: [
+          c("Surgencia", "Dir. Alejandro Montalvo • México • 2024 • 77’"),
+          c("Recuerdos Profundos", "Dir. Rafael Quiroga • México • 2024 • 10’"),
+        ],
+      }),
+      f("18:00", "Sala 2", "La Baja Inspira", "Programa 3 + Q&A • 97’", {
+        films: [
+          c("My Blue Whale Family", "Dir. Hugh Pearson • México • 2025 • 55’"),
+          c("Guardianes Del Golfo: From Sand to Sea", "Dir. Nicolas Diaz-Magaloni • México • 2026 • 18’"),
+          c("Tajé", "Dir. Ángel Linares • México • 2026 • 24’"),
+        ],
+      }),
+      f("20:00", "Sala 3", "Seis meses en el edificio rosa con azul", "Dir. Bruno Santamaría Razo • México, Brasil, Dinamarca • 2026 • 104’"),
+      f("20:00", "Sala 2", "Jaripeo", "Dir. Efraín Mojica, Rebecca Zweig • México, Estados Unidos • 2026 • 71’"),
+    ],
+  },
+  {
+    id: "miercoles",
+    label: "Miércoles 16 de diciembre",
+    funciones: [
+      f("18:00", "Sala 3", "La Baja Inspira", "Programa 4 + Q&A • 105’", {
+        films: [
+          c("BAJA VIVA", "Dir. Cristian Cortizo Perez • México • 2026 • 42’"),
+          c("Fiesta en la misión", "Dir. Alexandra Hernandez Borja • México • 2025 • 38’"),
+          c("Azul Vivo", "Dir. Fernando Castanier • México • 2025 • 17’"),
+          c("In Praise of Shadows", "Dir. Minori Murakami, Zoren Gold • México • 2026 • 10’"),
+        ],
+      }),
+      f("18:00", "Sala 2", "La Baja Inspira", "Programa 5 + Q&A • 106’", {
+        films: [
+          c("Oro Rojo", "Dir. Jesús Salazar • México • 2026 • 37’"),
+          c("La Ventana: Una Historia de Baja California Sur contada desde el canal de Isla Cerralvo", "Dir. Alonso I. Rodríguez de la Parra • México • 2026 • 34’"),
+          c("Tierra", "Dir. José Fernando Altieri • México • 2025 • 13’"),
+          c("La ventana a la esperanza", "Dir. Guillermo Acevedo • México • 2025 • 12’"),
+          c("Rata Canguro de San Quintín: 100 años de resiliencia", "Dir. Terra Peninsular • México • 2025 • 10’"),
+        ],
+      }),
+      f("20:15", "Sala 3", "Los Nuevos", "Dir. Rodrigo Plá • México, España • 2026 • 80’"),
+      f("20:15", "Sala 2", "Hijas del bosque", "Dir. Otilia Portillo Padua • México • 2026 • 95’"),
     ],
   },
 ];

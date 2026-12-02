@@ -248,14 +248,14 @@ export const agenda2026: AgendaDay[] = [
       blue([
         {
           id: "2026-12-10-coctel-recepcion",
-          time: "18:00 – 19:00 hrs",
+          time: "19:00 – 20:00 hrs",
           title: plain("Cóctel de recepción"),
           description: PATROCINIO_LUNCH,
           location: ZADUN_SUITE,
         },
         {
           id: "2026-12-10-un-passo-alla-volta",
-          time: "19:10 – 19:40 hrs",
+          time: "20:10 – 20:40 hrs",
           title: titled("Proyección + Q&A", "Un Passo Alla Volta"),
           href: EVENTO("un-passo-alla-volta"),
           subtitle: "Dir. Simone Coppo · Italia · 2026 · 14´",
@@ -265,7 +265,7 @@ export const agenda2026: AgendaDay[] = [
         },
         {
           id: "2026-12-10-not-not-jazz",
-          time: "19:40 – 21:15 hrs",
+          time: "20:40 – 22:15 hrs",
           title: titled("Proyección + Q&A", "Medeski, Martin & Wood: Not not jazz"),
           href: EVENTO("not-not-jazz"),
           subtitle: "Dir. Jason Miller · Estados Unidos · 2024 · 77´",
@@ -275,7 +275,7 @@ export const agenda2026: AgendaDay[] = [
         },
         {
           id: "2026-12-10-jam-ferragamo",
-          time: "21:15 – 22:15 hrs",
+          time: "22:15 – 23:00 hrs",
           title: plain(
             "Ferragamo presenta: Jam musical con Billy Martin con músicos locales de San José del Cabo",
           ),
@@ -284,7 +284,7 @@ export const agenda2026: AgendaDay[] = [
         },
         {
           id: "2026-12-10-dj-mo",
-          time: "22:15 – 00:00 hrs",
+          time: "23:15 – 01:00 hrs",
           title: plain("MO DJ Set"),
           location: ZADUN_SUITE,
         },
@@ -311,7 +311,7 @@ export const agenda2026: AgendaDay[] = [
             "Alfredo Aceves · Presidente del Fideicomiso Ciudad Creativa Digital y Alejandro Tavares · Director de FILMA Jalisco",
           ),
           description:
-            "¿Qué oportunidades ofrece Jalisco a los profesionales de las industrias creativas y audiovisuales? Una conversación para conocer de cerca el trabajo de Ciudad Creativa Digital y Filma Jalisco, los apoyos y recursos que ofrecen a creadores y empresas y cómo acceder a ellos. Abordaremos también cómo profesionales de otros estados y del extranjero pueden aprovechar estas iniciativas para desarrollar sus proyectos y generar nuevas colaboraciones",
+            "¿Qué oportunidades ofrece Jalisco a los profesionales de las industrias creativas y audiovisuales? Una conversación para conocer de cerca el trabajo de Ciudad Creativa Digital y Filma Jalisco, los apoyos y recursos que ofrecen a creadores y empresas y cómo acceder a ellos. Abordaremos también cómo profesionales de otros estados y del extranjero pueden aprovechar estas iniciativas para desarrollar sus proyectos y generar nuevas colaboraciones. Moderado por **Adolfo Margulis** · Director de cine y fotógrafo.",
           location: SALA_8,
           href: EVENTO("conversatorio-ciudad-creativa-digital-filma-jalisco"),
         },
@@ -444,7 +444,7 @@ export const agenda2026: AgendaDay[] = [
             "Next World’s: El storytelling como herramienta para la construcción de cultura y nuevos mundos",
           ),
           description:
-            "Participan:\n**Gary Alazraki** · Cineasta, guionista y showrunner\n**Jorge Suárez** · Fundador de Amber Studio\n**Stacy Perskie** · Fundador de REDRUM y productor del videojuego Mexican Ninja\n**Alfredo Aceves** · Presidente del Fideicomiso de Ciudad Creativa Digital\n\nUna conversación sobre cómo las historias dan forma a la cultura y a los imaginarios colectivos. El panel explora cómo una historia se amplía y se transforma al pasar de una película a un videojuego, un cortometraje o un video en redes sociales. A partir de ese cruce de formatos, la charla aborda las oportunidades para que el talento creativo en México desarrolle universos propios, genere propiedad intelectual y llegue a audiencias internacionales. Moderado por **Isabel Gil** · Directora de Relaciones Culturales y Jefa de Artes para el British Council en México",
+            "Participan:\n**Gary Alazraki** · Cineasta, guionista y showrunner\n**Jorge Suárez** · Fundador de Amber Studio\n**Stacy Perskie** · Fundador de REDRUM y productor del videojuego Mexican Ninja\n**Alfredo Aceves** · Presidente del Fideicomiso de Ciudad Creativa Digital\n\nUna conversación sobre cómo las historias dan forma a la cultura y a los imaginarios colectivos. El panel explora cómo una historia se amplía y se transforma al pasar de una película a un videojuego, un cortometraje o un video en redes sociales. A partir de ese cruce de formatos, la charla aborda las oportunidades para que el talento creativo en México desarrolle universos propios, genere propiedad intelectual y llegue a audiencias internacionales.",
           location: SALA_8,
           href: EVENTO("panel-next-worlds"),
         },

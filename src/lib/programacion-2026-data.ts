@@ -612,8 +612,6 @@ export const eventos2026: Evento[] = [
       "Panel — *Next World’s: El storytelling como herramienta para la construcción de cultura y nuevos mundos*",
     cardTitle: "Panel — Next World’s",
     venue: "Cinépolis San José del Cabo | Sala 8",
-    credit:
-      "Moderado por Isabel Gil · Directora de Relaciones Culturales y Jefa de Artes para el British Council en México",
     image: "/images/programacion-2026/panel-next-worlds.jpg",
     imageAlt: "Ilustración de un guerrero con sombrero frente a un templo",
     accent: "#006666",
@@ -644,11 +642,6 @@ export const eventos2026: Evento[] = [
             name: "Alfredo Aceves",
             image: "/images/programacion-2026/personas/alfredo-aceves.jpg",
             meta: "Presidente del Fideicomiso de Ciudad Creativa Digital",
-          },
-          {
-            name: "Isabel Gil",
-            image: "/images/programacion-2026/personas/isabel-gil.jpg",
-            meta: "Moderadora · Directora de Relaciones Culturales y Jefa de Artes para el British Council en México",
           },
         ],
       },
