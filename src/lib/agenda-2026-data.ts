@@ -231,11 +231,11 @@ export const agenda2026: AgendaDay[] = [
           time: "16:00 – 16:35 hrs",
           title: titled(
             "Panel",
-            "La Baja Inspira: Biodiversidad, memoria histórica y desarrollo sostenible de Baja California Sur",
+            "Narrar la Baja: historias que transforman nuestra mirada",
           ),
           href: LBI,
           description:
-            "Presentación del proceso de selección y anuncio de los proyectos ganadores de cada categoría, seguida de la proyección de los documentales seleccionados. Moderado por **Iván Carrillo**",
+            "¿Qué significa narrar un territorio tan diverso y complejo como la Baja? A partir de las experiencias de los realizadores de La Baja Inspira, exploraremos distintas formas de acercarnos cinematográficamente a la naturaleza, las comunidades y la identidad cultural de la región. Una conversación sobre los desafíos creativos, narrativos y éticos de documentar el territorio, el potencial del cine para generar conocimiento y conciencia sobre su futuro, y el papel de La Baja Inspira como plataforma para impulsar la creación documental y dar visibilidad a nuevas historias. 5 proyectos seleccionados presentan su trabajo ante el panel y el público\n\nPanelistas: **Inti Cordera, Alexandra Hernández Borja, Alejandro Montalvo, Alonso I. Rodríguez de la Parra** y **Ela Diffenbaugh**\nModerado por **Iván Carrillo** · Periodista y documentalista",
           location: TROPICANA,
         },
         {
@@ -406,9 +406,9 @@ export const agenda2026: AgendaDay[] = [
           href: EVENTO("zoe-memorex-rexsexex-y-mas"),
         },
         {
-          id: "2026-12-11-puma-kutz",
+          id: "2026-12-11-puma-kut",
           time: "22:20 – 00:00 hrs",
-          title: plain("Puma + Kutz DJ Set"),
+          title: plain("Puma + Kut DJ Set"),
           location: JW_TERRAZA,
         },
       ]),
@@ -525,22 +525,6 @@ export const agenda2026: AgendaDay[] = [
           location: GANZO_ROOFTOP,
         },
       ]),
-      blue([
-        {
-          id: "2026-12-12-gala",
-          time: "20:00 – 22:30 hrs",
-          title: plain("Gala de Clausura + Cóctel"),
-          description: PATROCINIO_LUNCH,
-          location: "Suelo Sur",
-        },
-        {
-          id: "2026-12-12-fiesta-cierre",
-          time: "22:30 – 01:00 hrs",
-          title: plain("Fiesta de Cierre"),
-          description: "Showcase musical",
-          location: "Suelo Sur",
-        },
-      ]),
     ],
   },
   {
@@ -610,7 +594,7 @@ export const agendaSectionCards2026: AgendaSectionCard[] = [
     id: "beyond-the-screen",
     title: plain("Programa #BeyondTheScreen"),
     time: "18:00–01:00 hrs",
-    location: "La Marina | Zadún, Ritz-Carlton Reserve, Los Cabos, ubicado en Puerto Los Cabos | JW Marriott Los Cabos, ubicado en Puerto Los Cabos | Suelo Sur",
+    location: "La Marina | Zadún, Ritz-Carlton Reserve, Los Cabos, ubicado en Puerto Los Cabos | JW Marriott Los Cabos, ubicado en Puerto Los Cabos",
     description: [
       line(
         t("Proyecciones al aire libre · Conversatorios · Fiestas · "),
