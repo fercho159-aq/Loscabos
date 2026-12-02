@@ -96,7 +96,7 @@ export const programaCine2026: DiaPrograma[] = [
       f("12:45", "Sala 8", "Sentimental + Q&A", "Dir. Cesc Gay • España • 2020 • 82’"),
       f("14:50", "Sala 8", "Life Achievement Award — Manuel Arango", "30’"),
       f("16:30", "Sala 8", "Frequencies of Now", "Programa 2 + Q&A • 100’", {
-        films: [c("Pánico", "Dir. Jorge Catoni, Renata Valencia • Chile • 2024 • 100’")],
+        films: [c("PANICO", "Dir. Jorge Catoni, Renata Valencia • Chile • 2026 • 100’")],
       }),
       f("17:00", "Sala 2", "Los Mariachis Perdidos + Q&A", "Dir. Francisco Ohem • México • 2026 • 80’"),
       f("17:00", "Sala 3", "Los Nuevos + Q&A", "Dir. Rodrigo Plá • México, España • 2026 • 80’"),

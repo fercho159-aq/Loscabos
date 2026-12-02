@@ -915,13 +915,13 @@ export const peliculas2026: Pelicula2026[] = [
   },
   {
     "slug": "panico",
-    "title": "Pánico",
+    "title": "PANICO",
     "categoryId": "frequencies-of-now",
     "directors": "Jorge Catoni, Renata Valencia",
     "countries": "Chile",
-    "year": "2024",
+    "year": "2026",
     "duration": "100’",
-    "synopsis": "Pánico, una banda franco-chilena, fue una fuerza clave en la escena musical independiente de Chile durante la década de los noventa. Formada por Eduardo Henríquez —quien partió al exilio (Toronto, Tokio y París) junto con su familia huyendo de la dictadura— y Caroline Chaspoul, ambos se conocieron en Francia durante su adolescencia y comenzaron a hacer música juntos. Más tarde se mudaron a Chile tras el fin de la dictadura, en un periodo de intensa efervescencia artística. Destacándose por su enfoque vanguardista, creatividad, espíritu innovador y ética DIY (hazlo tú mismo), Pánico trazó un camino único que los llevó de regreso a Francia. En el trayecto, establecieron vínculos singulares con la banda escocesa Franz Ferdinand. Su trayectoria estuvo marcada por la disidencia, la libertad de expresión, el autosabotaje y los malentendidos.",
+    "synopsis": "PANICO, una banda franco-chilena, fue una fuerza clave en la escena musical independiente de Chile durante la década de los noventa. Formada por Eduardo Henríquez —quien partió al exilio (Toronto, Tokio y París) junto con su familia huyendo de la dictadura— y Caroline Chaspoul, ambos se conocieron en Francia durante su adolescencia y comenzaron a hacer música juntos. Más tarde se mudaron a Chile tras el fin de la dictadura, en un periodo de intensa efervescencia artística. Destacándose por su enfoque vanguardista, creatividad, espíritu innovador y ética DIY (hazlo tú mismo), PANICO trazó un camino único que los llevó de regreso a Francia. En el trayecto, establecieron vínculos singulares con la banda escocesa Franz Ferdinand. Su trayectoria estuvo marcada por la disidencia, la libertad de expresión, el autosabotaje y los malentendidos.",
     "image": "/images/seleccion-oficial-2026/panico-still.jpg",
     "poster": "/images/seleccion-oficial-2026/panico-poster.jpg",
     "trailerUrl": "https://vimeo.com/1212729765/940246014c?fl=pl&fe=vl"
