@@ -361,7 +361,7 @@ export const agenda2026: AgendaDay[] = [
         },
         {
           id: "2026-12-11-panel-media-pimienta",
-          time: "16:00 – 16:30 hrs",
+          time: "16:00 – 16:45 hrs",
           title: [
             line(
               t("Panel — "),
@@ -377,7 +377,7 @@ export const agenda2026: AgendaDay[] = [
         },
         {
           id: "2026-12-11-dj-set",
-          time: "16:30 – 17:30 hrs",
+          time: "16:45 – 17:30 hrs",
           title: plain("DJ Set"),
           location: JW_ANFITEATRO,
         },
