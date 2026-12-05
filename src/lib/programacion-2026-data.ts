@@ -216,6 +216,11 @@ export const eventos2026: Evento[] = [
             image: "/images/programacion-2026/personas/elena-fortes.jpg",
             meta: "Productora",
           },
+          {
+            name: "Marion Cortina",
+            image: "/images/programacion-2026/personas/marion-cortina.jpg",
+            meta: "Curadora de contenido y locutora",
+          },
         ],
       },
       {

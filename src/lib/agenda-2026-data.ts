@@ -235,7 +235,7 @@ export const agenda2026: AgendaDay[] = [
           ),
           href: LBI,
           description:
-            "¿Qué significa narrar un territorio tan diverso y complejo como la Baja? A partir de las experiencias de los realizadores de La Baja Inspira, exploraremos distintas formas de acercarnos cinematográficamente a la naturaleza, las comunidades y la identidad cultural de la región. Una conversación sobre los desafíos creativos, narrativos y éticos de documentar el territorio, el potencial del cine para generar conocimiento y conciencia sobre su futuro, y el papel de La Baja Inspira como plataforma para impulsar la creación documental y dar visibilidad a nuevas historias. 5 proyectos seleccionados presentan su trabajo ante el panel y el público\n\nPanelistas: **Inti Cordera, Alexandra Hernández Borja, Alejandro Montalvo, Alonso I. Rodríguez de la Parra** y **Ela Diffenbaugh**\nModerado por **Iván Carrillo** · Periodista y documentalista",
+            "¿Qué significa narrar un territorio tan diverso y complejo como la Baja? A partir de las experiencias de los realizadores de La Baja Inspira, exploraremos distintas formas de acercarnos cinematográficamente a la naturaleza, las comunidades y la identidad cultural de la región. Una conversación sobre los desafíos creativos, narrativos y éticos de documentar el territorio, el potencial del cine para generar conocimiento y conciencia sobre su futuro, y el papel de La Baja Inspira como plataforma para impulsar la creación documental y dar visibilidad a nuevas historias. 5 proyectos seleccionados presentan su trabajo ante el panel y el público\n\nPanelistas: **Inti Cordera, Alejandro Montalvo, Alonso I. Rodríguez de la Parra** y **Ela Diffenbaugh**\nModerado por **Iván Carrillo** · Periodista y documentalista",
           location: TROPICANA,
         },
         {
@@ -424,7 +424,7 @@ export const agenda2026: AgendaDay[] = [
           time: "9:00 – 11:00 hrs",
           title: titled("Desayuno", "Mujeres en la Industria"),
           description:
-            "**Participan:**\n**Griselda Siciliani** · Actriz\n**Johana Murillo** · Actriz\n**Ximena Lamadrid** · Actriz\n**Elena Fortes** · Productora\n\nModerado por:\n**Claudia Cándano** · Editora en Jefe de ELLE México\n**Andrea Rendon** · Fundadora de Girls at Films\n\nMujeres del ecosistema fílmico mexicano e internacional, en colaboración con Girls at Films, Elle México, Hollywood Reporter y Quién",
+            "**Participan:**\n**Griselda Siciliani** · Actriz\n**Johana Murillo** · Actriz\n**Ximena Lamadrid** · Actriz\n**Elena Fortes** · Productora\n**Marion Cortina** · Curadora de contenido y locutora\n\nModerado por:\n**Claudia Cándano** · Editora en Jefe de ELLE México\n**Andrea Rendon** · Fundadora de Girls at Films\n\nMujeres del ecosistema fílmico mexicano e internacional, en colaboración con Girls at Films, Elle México, Hollywood Reporter y Quién",
           location: "Sage",
           href: EVENTO("desayuno-girls-at-films"),
         },
@@ -510,8 +510,16 @@ export const agenda2026: AgendaDay[] = [
           location: GANZO_ROOFTOP,
         },
         {
+          id: "2026-12-12-pitch-industria",
+          time: "16:45 – 17:15 hrs",
+          title: titled("Pitch de industria", "Lab de escritura presentado por Hotel el Ganzo"),
+          description:
+            "Seis participantes presentan los proyectos cinematográficos que trabajaron en el taller de guionismo del programa artístico de Hotel El Ganzo. Cada uno compartirá en qué etapa está su película y cuáles son sus próximos pasos.",
+          location: GANZO_ROOFTOP,
+        },
+        {
           id: "2026-12-12-next-wave",
-          time: "16:45 – 17:20 hrs",
+          time: "17:15 – 17:45 hrs",
           title: titled("Panel", "The Next Wave: Emerging Filmmakers"),
           description:
             "Presentado por **Salomon**\nCineastas participantes: **Natalia León, Mariana Mendívil, Diego Gaxiola, Karla Condado, Leo Aguirre, Amandine Thomas, Gabriela Ortega, Federico Luis, Eduardo Braun, Josefina Montino y Martín André**\n\nConoce a los 11 cineastas emergentes de América Latina que forman parte de The Next Wave, un programa dedicado a impulsar nuevas voces del cine latinoamericano. En su presentación oficial, descubriremos a los talentos seleccionados y sus perspectivas creativas. Moderado por **Carlos López Estrada**, cineasta y fundador de Antigravity Academy",
@@ -520,8 +528,8 @@ export const agenda2026: AgendaDay[] = [
         },
         {
           id: "2026-12-12-dj-set",
-          time: "17:30 – 18:30 hrs",
-          title: plain("DJ Set"),
+          time: "17:45 – 18:45 hrs",
+          title: plain("Showcase musical"),
           location: GANZO_ROOFTOP,
         },
       ]),

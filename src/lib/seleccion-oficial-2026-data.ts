@@ -61,6 +61,10 @@ export const peliculasSeleccionLiberadas2026 = [
   "odisea-nacional",
   "cameron-winter-at-carnegie-hall",
   "sentimental",
+  "rehearsals-for-a-revolution",
+  "wishful-thinking",
+  "the-only-living-pickpocket-in-new-york",
+  "tender-loving-care",
 ];
 
 // Selección Oficial 2026: contenido y materiales proporcionados en el documento.
@@ -695,7 +699,10 @@ export const peliculas2026: Pelicula2026[] = [
     "countries": "Irán",
     "year": "2026",
     "duration": "95’",
-    "synopsis": "Pegah Ahangarani traza su vida a través de cinco retratos de familiares y mentores. Utilizando archivos personales, videos caseros, protestas y periódicos, relata más de 40 años de historia iraní desde 1979 hasta 2026."
+    "synopsis": "A través de cinco retratos de familiares y mentores —cinco expresiones de resistencia—, Pegah Ahangarani esboza la historia de su vida. A partir de archivos personales, videos caseros, grabaciones de protestas callejeras, periódicos y voces registradas, recorre más de 40 años de la historia de Irán. Desde los primeros días de 1979 hasta la guerra que comenzó en 2026, entrelaza memorias íntimas y colectivas para dar forma al retrato de un país marcado por la represión política y por la esperanza constante de una revolución.",
+    "image": "/images/seleccion-oficial-2026/rehearsals-for-a-revolution-still.jpg",
+    "trailerUrl": "https://drive.google.com/file/d/1asCTCktHpPbtBua4dAScqogkZYD1hUJu/view",
+    "trailerLabel": "Clip"
   },
   {
     "slug": "santitos",
@@ -770,7 +777,9 @@ export const peliculas2026: Pelicula2026[] = [
     "countries": "Estados Unidos",
     "year": "2026",
     "duration": "88’",
-    "synopsis": "Un carterista experimentado debe recorrer Nueva York en una misión para recuperar lo robado después de que un robo sale mal."
+    "synopsis": "Harry es un estafador de la vieja escuela. Como clásico neoyorquino nato, se abre paso por la vida untando manos con dinero en efectivo y confiando en su ingenio y sus contactos. Pero los tiempos están cambiando para Harry. Su botín diario como carterista ya no son billetes verdes ni relojes de pulsera, sino tarjetas de crédito y teléfonos celulares. Y, una noche desafortunada, criptomonedas y una pistola.\nThe Only Living Pickpocket in New York es un retrato nostálgico de un delincuente de poca monta que intenta abrirse camino en el mundo digitalmente conectado de hoy. La metrópolis moderna del guionista y director Noah Segan cobra impulso gracias a los vestigios de una época pasada, con una acción a ras de calle que resplandece de la mano de un elenco estupendo, encabezado por la excepcional interpretación de John Turturro como Harry.",
+    "image": "/images/seleccion-oficial-2026/the-only-living-pickpocket-in-new-york-still.jpg",
+    "poster": "/images/seleccion-oficial-2026/the-only-living-pickpocket-in-new-york-poster.jpg"
   },
   {
     "slug": "teatro-secreto",
@@ -785,6 +794,19 @@ export const peliculas2026: Pelicula2026[] = [
     "image": "/images/seleccion-oficial-2026/teatro-secreto-still.jpg",
     "poster": "/images/seleccion-oficial-2026/teatro-secreto-poster.jpg",
     "trailerUrl": "https://drive.google.com/file/d/1S6bx2grmBpfANtDDRAKv3d2rHXKskCIw/view?usp=drive_link"
+  },
+  {
+    "slug": "tender-loving-care",
+    "title": "Tender Loving Care",
+    "categoryId": "marejada-internacional",
+    "directors": "Mike Leigh",
+    "countries": "Reino Unido, Estados Unidos",
+    "year": "2026",
+    "duration": "107’",
+    "synopsis": "Amy es una trabajadora social que atiende a jóvenes en hogares de acogida. Acaba de terminar con su novio de toda la vida, quien regresó con su esposa y su hijo pequeño. Se muda con su mejor amiga, Rosie, que trabaja en servicios sociales para adultos mayores. Amy ya había vivido con Rosie en su departamento hace algunos años y ambas están encantadas de volver a estar juntas. Birdie y Geoc son los padres jubilados de Amy y viven en un cómodo departamento en la planta baja. Ambos solían trabajar para el ayuntamiento local: ella en recursos humanos y él en administración. Amy los visita con regularidad y mantienen una relación muy cariñosa. Al principio evita contarles que su pareja la dejó, pero animada por Rosie termina confesándolo y ellos, a quienes nunca les cayó bien, se alegran muchísimo. Le tienen mucho cariño a Rosie y siempre les da gusto verla; además, se entusiasman al saber que empezó a salir con un bombero. Birdie, Amy y Rosie regresan a casa tras una noche de chicas en el pub y encuentran a Geoc sufriendo lapsos espasmódicos.\nUn médico acude a revisarlo y le dice a Birdie que podrían ser los primeros signos de demencia. Geoc guarda cama. Cuando Amy y Rosie lo visitan a él y a Birdie, él se anima un poco y todos cantan juntos. Tras haber dejado de lado las citas por el momento, Amy pasa una velada tranquila en el departamento mientras Rosie sale a encontrarse con su bombero. Para su gran enojo, él la deja plantada. Geoc comienza a apagarse poco a poco, y Birdie y Amy pasan momentos muy valiosos junto a su cama, recordando tiempos pasados más felices. Un hombre mayor —a quien, al inicio de la película, Rosie había visitado en el hospital e intentado mantener a salvo— permanece sentado solo en el umbral de una puerta, en una concurrida calle de Londres.",
+    "image": "/images/seleccion-oficial-2026/tender-loving-care-still.jpg",
+    "poster": "/images/seleccion-oficial-2026/tender-loving-care-poster.jpg",
+    "trailerUrl": "https://drive.google.com/file/d/1ObilXwRbAK5ZUrl2ESdknAa1sS4hi41q/view"
   },
   {
     "slug": "tierra",
@@ -834,7 +856,8 @@ export const peliculas2026: Pelicula2026[] = [
     "countries": "Estados Unidos",
     "year": "2026",
     "duration": "90’",
-    "synopsis": "Una pareja descubre que sus emociones afectan físicamente su entorno, haciéndoles plantearse si su relación les beneficia o les perjudica."
+    "synopsis": "Wishful Thinking sigue a Julia, una ambiciosa diseñadora de videojuegos, y a Charlie, un músico que lucha por salir adelante, quienes ya no saben cómo reparar su volátil relación. Tras asistir a un seminario de terapia de pareja dirigido por unos misteriosos sanadores gemelos, descubren que los altibajos de su relación tienen efectos sobrenaturales en el mundo que los rodea. Con terremotos, la bolsa de valores y naciones enteras en riesgo, Charlie y Julia deberán afrontar si su apasionado amor puede sobrevivir en medio de tanto caos.",
+    "image": "/images/seleccion-oficial-2026/wishful-thinking-still.jpg"
   },
   {
     "slug": "afilo-mi-gillete",
