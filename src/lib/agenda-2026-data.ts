@@ -266,20 +266,15 @@ export const agenda2026: AgendaDay[] = [
         {
           id: "2026-12-10-not-not-jazz",
           time: "20:40 – 22:15 hrs",
-          title: titled("Proyección + Q&A", "Medeski, Martin & Wood: Not not jazz"),
+          title: titled("Proyección", "Medeski, Martin & Wood: Not not jazz"),
           href: EVENTO("not-not-jazz"),
           subtitle: "Dir. Jason Miller · Estados Unidos · 2024 · 77´",
-          description:
-            "**Q&A con Billy Martin**, baterista de Medeski, Martin & Wood, y **Nicolás Celis** (fundador de Pimienta Films)",
           location: ZADUN_SUITE,
         },
         {
           id: "2026-12-10-jam-ferragamo",
           time: "22:15 – 23:00 hrs",
-          title: plain(
-            "Ferragamo presenta: Jam musical con Billy Martin con músicos locales de San José del Cabo",
-          ),
-          description: "**Jam Billy Martin** + talento local",
+          title: plain("Ferragamo presenta: Jam con músicos locales de San José del Cabo"),
           location: ZADUN_SUITE,
         },
         {

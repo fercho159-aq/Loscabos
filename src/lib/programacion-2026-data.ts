@@ -407,7 +407,7 @@ export const eventos2026: Evento[] = [
   },
   {
     slug: "not-not-jazz",
-    title: "Proyección + Q&A — *Medeski, Martin & Wood: Not not jazz*",
+    title: "Proyección — *Medeski, Martin & Wood: Not not jazz*",
     cardTitle: "Proyección — Not not jazz",
     venue: "Zadún, Ritz-Carlton Reserve, Los Cabos, ubicado en Puerto Los Cabos · En la Suite Reserve",
     credit: "Dir. Jason Miller · Estados Unidos · 2024 · 77’",
@@ -416,25 +416,7 @@ export const eventos2026: Evento[] = [
     imageAlt: "Medeski, Martin & Wood en el póster de Not not jazz",
     accent: "#081722",
     body: [
-      "Q&A con Billy Martin, baterista de Medeski, Martin & Wood, y Nicolás Celis (fundador de Pimienta Films).",
-    ],
-    groups: [
-      {
-        title: "Participan",
-        layout: "bio",
-        people: [
-          {
-            name: "Billy Martin",
-            image: "/images/programacion-2026/personas/billy-martin.jpg",
-            meta: "Baterista de Medeski, Martin & Wood",
-          },
-          {
-            name: "Nicolás Celis",
-            image: "/images/programacion-2026/personas/nico-celis.jpg",
-            meta: "Fundador de Pimienta Films",
-          },
-        ],
-      },
+      "Proyección de Medeski, Martin & Wood: Not not jazz, dirigida por Jason Miller.",
     ],
   },
   {
