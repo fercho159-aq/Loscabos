@@ -172,6 +172,7 @@ export const agenda2026: AgendaDay[] = [
           id: "2026-12-10-bienvenida",
           time: "11:15 – 11:30 hrs",
           title: plain("Bienvenida"),
+          description: "Host: **Ileana Rodríguez Reclu**",
           location: SALA_8,
         },
         {
@@ -260,12 +261,12 @@ export const agenda2026: AgendaDay[] = [
           href: EVENTO("un-passo-alla-volta"),
           subtitle: "Dir. Simone Coppo · Italia · 2026 · 14´",
           description:
-            "El cortometraje de **Simone Coppo** y **Martina Ferragamo** estrenado en el Teatro La Fenice dentro de la *Mostra de Venecia*. Una reflexión sobre los nuevos comienzos y sobre el tiempo que toma convertir un legado en una elección propia\n**Q&A con Martina Ferragamo y Simone Coppo**. Moderado por **Rodrigo García** de Central Films",
+            "El cortometraje de **Simone Coppo** y **Martina Ferragamo** estrenado en el Teatro La Fenice dentro de la *Mostra de Venecia*. Una reflexión sobre los nuevos comienzos y sobre el tiempo que toma convertir un legado en una elección propia\n**Q&A con Martina Ferragamo y Simone Coppo**. Moderado por **Rodrigo García** · Fundador de Central Films y director de la película *Morro*.",
           location: ZADUN_SUITE,
         },
         {
           id: "2026-12-10-not-not-jazz",
-          time: "20:40 – 22:15 hrs",
+          time: "20:40 – 22:00 hrs",
           title: titled("Proyección", "Medeski, Martin & Wood: Not not jazz"),
           href: EVENTO("not-not-jazz"),
           subtitle: "Dir. Jason Miller · Estados Unidos · 2024 · 77´",
@@ -273,13 +274,13 @@ export const agenda2026: AgendaDay[] = [
         },
         {
           id: "2026-12-10-jam-ferragamo",
-          time: "22:15 – 23:00 hrs",
+          time: "22:00 – 23:00 hrs",
           title: plain("Ferragamo presenta: Jam con músicos locales de San José del Cabo"),
           location: ZADUN_SUITE,
         },
         {
           id: "2026-12-10-dj-mo",
-          time: "23:15 – 01:00 hrs",
+          time: "23:00 – 01:00 hrs",
           title: plain("MO DJ Set"),
           location: ZADUN_SUITE,
         },
@@ -295,6 +296,7 @@ export const agenda2026: AgendaDay[] = [
           id: "2026-12-11-bienvenida",
           time: "11:15 – 11:30 hrs",
           title: plain("Bienvenida"),
+          description: "Host: **Ileana Rodríguez Reclu**",
           location: SALA_8,
         },
         {
@@ -366,7 +368,7 @@ export const agenda2026: AgendaDay[] = [
             ),
           ],
           description:
-            "Presentado por Coalition M·É·D·I·A·\n\nEn un panorama global cada vez más concentrado, los festivales siguen siendo el espacio vital donde nacen las alianzas independientes más arriesgadas. A través de la experiencia concreta de *Insectario* entre México y Canadá, esta mesa explora los retos y oportunidades de la coproducción transnacional, cómo potenciar la vocación de industria de los festivales y cómo construir proyectos que echen raíz en sus comunidades",
+            "Presentado por Coalition M·É·D·I·A·\n\nBienvenida por **Marina Mathieu** · Directora General de Coalition M·É·D·I·A·\n\nEn un panorama global cada vez más concentrado, los festivales siguen siendo el espacio vital donde nacen las alianzas independientes más arriesgadas. A través de la experiencia concreta de *Insectario* entre México y Canadá, esta mesa explora los retos y oportunidades de la coproducción transnacional, cómo potenciar la vocación de industria de los festivales y cómo construir proyectos que echen raíz en sus comunidades",
           href: EVENTO("panel-mas-alla-del-mercado"),
           location: JW_ANFITEATRO,
         },
@@ -429,6 +431,7 @@ export const agenda2026: AgendaDay[] = [
           id: "2026-12-12-bienvenida",
           time: "11:15 – 11:30 hrs",
           title: plain("Bienvenida"),
+          description: "Host: **Ileana Rodríguez Reclu**",
           location: SALA_8,
         },
         {
@@ -509,7 +512,7 @@ export const agenda2026: AgendaDay[] = [
           time: "16:45 – 17:15 hrs",
           title: titled("Pitch de industria", "Lab de escritura presentado por Hotel el Ganzo"),
           description:
-            "Seis participantes presentan los proyectos cinematográficos que trabajaron en el taller de guionismo del programa artístico de Hotel El Ganzo. Cada uno compartirá en qué etapa está su película y cuáles son sus próximos pasos.",
+            "Proyectos y participantes:\n*Pérez Dahlmann* · **Pablo Pérez Lombardini**\n*Todo crece aquí* · **Maria Regina Rios Ceja** y **Juan Carlos Reyes**\n*En esta casa siempre es verano* · **Jorge Granados Ross**\n*El animal* · **Matías Rodríguez Sfeir**\n*Tenemos gente esperando* · **Emilio Azuela**\nPresenta: **Lucía Díaz**\n\nSeis participantes presentan los proyectos cinematográficos que trabajaron en el taller de guionismo del programa artístico de Hotel El Ganzo. Cada uno compartirá en qué etapa está su película y cuáles son sus próximos pasos.",
           location: GANZO_ROOFTOP,
         },
         {

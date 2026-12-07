@@ -384,7 +384,7 @@ export const eventos2026: Evento[] = [
     body: [
       "El cortometraje de Simone Coppo y Martina Ferragamo estrenado en el Teatro La Fenice dentro de la Mostra de Venecia.",
       "Una reflexión sobre los nuevos comienzos y sobre el tiempo que toma convertir un legado en una elección propia.",
-      "Q&A con Martina Ferragamo y Simone Coppo. Moderado por Rodrigo García de Central Films.",
+      "Q&A con Martina Ferragamo y Simone Coppo. Moderado por Rodrigo García · Fundador de Central Films y director de la película Morro.",
     ],
     groups: [
       {
@@ -399,7 +399,7 @@ export const eventos2026: Evento[] = [
           {
             name: "Rodrigo García",
             image: "/images/programacion-2026/personas/rodrigo-garcia.jpg",
-            meta: "Modera · Central Films",
+            meta: "Modera · Fundador de Central Films",
           },
         ],
       },
@@ -646,6 +646,7 @@ export const eventos2026: Evento[] = [
     accent: "#960942",
     body: [
       "Presentado por Coalition M·É·D·I·A·",
+      "Bienvenida por Marina Mathieu · Directora General de Coalition M·É·D·I·A·",
       "En un panorama global cada vez más concentrado, los festivales siguen siendo el espacio vital donde nacen las alianzas independientes más arriesgadas. A través de la experiencia concreta de Insectario entre México y Canadá, esta mesa explora los retos y oportunidades de la coproducción transnacional, cómo potenciar la vocación de industria de los festivales y cómo construir proyectos que echen raíz en sus comunidades.",
     ],
     presentedLabel: "En colaboración con",

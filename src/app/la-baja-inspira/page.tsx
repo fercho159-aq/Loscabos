@@ -225,11 +225,6 @@ const juradoEjes = [
         img: "/images/jurado/alejandro-rivas.jpg",
       },
       {
-        name: "Francisco Laresgoiti",
-        desc: (<>Director del documental <em>Santuarios del infinito</em> y productor de <em>Atado de años</em>, sobre el making of del oscarizado <em>Centinelas del silencio</em> (1971).</>),
-        img: "/images/jurado/francisco-laresgoiti.png",
-      },
-      {
         name: "Inti Cordera",
         nameUrl: "https://www.instagram.com/inticordera/",
         desc: (
