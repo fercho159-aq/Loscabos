@@ -249,14 +249,14 @@ export const agenda2026: AgendaDay[] = [
       blue([
         {
           id: "2026-12-10-coctel-recepcion",
-          time: "19:00 – 20:00 hrs",
+          time: "19:00 – 19:15 hrs",
           title: plain("Cóctel de recepción"),
           description: PATROCINIO_LUNCH,
           location: ZADUN_SUITE,
         },
         {
           id: "2026-12-10-un-passo-alla-volta",
-          time: "20:10 – 20:40 hrs",
+          time: "19:15 – 19:45 hrs",
           title: titled("Proyección + Q&A", "Un Passo Alla Volta"),
           href: EVENTO("un-passo-alla-volta"),
           subtitle: "Dir. Simone Coppo · Italia · 2026 · 14´",
@@ -266,7 +266,7 @@ export const agenda2026: AgendaDay[] = [
         },
         {
           id: "2026-12-10-not-not-jazz",
-          time: "20:40 – 22:00 hrs",
+          time: "19:45 – 21:02 hrs",
           title: titled("Proyección", "Medeski, Martin & Wood: Not not jazz"),
           href: EVENTO("not-not-jazz"),
           subtitle: "Dir. Jason Miller · Estados Unidos · 2024 · 77´",
@@ -274,13 +274,13 @@ export const agenda2026: AgendaDay[] = [
         },
         {
           id: "2026-12-10-jam-ferragamo",
-          time: "22:00 – 23:00 hrs",
+          time: "21:02 – 22:00 hrs",
           title: plain("Ferragamo presenta: Jam con músicos locales de San José del Cabo"),
           location: ZADUN_SUITE,
         },
         {
           id: "2026-12-10-dj-mo",
-          time: "23:00 – 01:00 hrs",
+          time: "22:00 – 23:00 hrs",
           title: plain("MO DJ Set"),
           location: ZADUN_SUITE,
         },
