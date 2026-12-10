@@ -93,8 +93,8 @@ export const programaCine2026: DiaPrograma[] = [
     id: "sabado",
     label: "Sábado 12 de diciembre",
     funciones: [
-      f("12:45", "Sala 8", "Sentimental + Q&A", "Dir. Cesc Gay • España • 2020 • 82’"),
-      f("14:50", "Sala 8", "Life Achievement Award — Manuel Arango", "30’"),
+      f("12:00", "Sala 8", "Sentimental + Q&A", "Dir. Cesc Gay • España • 2020 • 82’"),
+      f("14:00", "Sala 8", "Life Achievement Award — Manuel Arango", "20’"),
       f("16:30", "Sala 8", "Frequencies of Now", "Programa 2 + Q&A • 100’", {
         films: [c("PANICO", "Dir. Jorge Catoni, Renata Valencia • Chile • 2026 • 100’")],
       }),

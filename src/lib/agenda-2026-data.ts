@@ -447,21 +447,8 @@ export const agenda2026: AgendaDay[] = [
           href: EVENTO("panel-next-worlds"),
         },
         {
-          id: "2026-12-12-inna-payan",
-          time: "12:05 – 12:25 hrs",
-          title: keynote(
-            "Keynote",
-            "Estrategias de producción y financiamiento para el cine independiente",
-            "Inna Payán · Productora independiente",
-          ),
-          href: EVENTO("keynote-inna-payan"),
-          description:
-            "¿Cómo construir una estrategia financiera que permita llevar una película de la idea a la pantalla? A partir de su experiencia como productora independiente, Inna Payán compartirá las claves para combinar inversión privada, fondos, estímulos como EFICINE e incentivos, así como estructurar coproducciones y alianzas estratégicas. Una conversación sobre cómo hacer viables los proyectos cinematográficos sin comprometer su visión creativa",
-          location: SALA_8,
-        },
-        {
           id: "2026-12-12-sentimental",
-          time: "12:30 – 14:20 hrs",
+          time: "12:00 – 14:00 hrs",
           title: titled("Proyección + Q&A", "Sentimental"),
           subtitle: "Dir. Cesc Gay · España · 2020 · 82´",
           description: "**Q&A** con **Griselda Siciliani**. Entrevista por **Marion Cortina**, curadora de contenido y locutora",
@@ -470,7 +457,7 @@ export const agenda2026: AgendaDay[] = [
         },
         {
           id: "2026-12-12-life-achievement",
-          time: "14:20 – 14:40 hrs",
+          time: "14:00 – 14:20 hrs",
           title: plain("Life Achievement Award — Manuel Arango"),
           description: "Entregado por Marina Stavenhagen · Directora General de la Cineteca Nacional",
           location: SALA_8,
