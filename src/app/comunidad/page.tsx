@@ -178,7 +178,7 @@ const groups: Group[] = [
     title: "The Next Wave — Emerging Filmmaker Panel",
     accent: "var(--color-orange)",
     people: [
-      { name: "Carlos López Estrada", role: "Moderador <br> Cineasta y fundador de Antigravity Academy", image: "/images/programacion-2026/personas/carlos-lopez-estrada.jpg" },
+      { name: "Adolfo Margulis", role: "Moderador <br> Director de cine y fotógrafo", image: "/images/comunidad/adolfo-margulis.jpg" },
       { name: "Mariana Mendívil", role: "“Memoria de un Cuerpo Desplazado” <br> Cineasta, artista visual y animadora", image: "/images/comunidad/mariana-mendivil.jpg" },
       { name: "Diego Gaxiola", role: "“Circo de Loy” <br> Guionista, director y productor", image: "/images/comunidad/diego-gaxiola.jpg" },
       { name: "Karla Condado", role: "“Miriam” <br> Directora, guionista y fotógrafa", image: "/images/comunidad/karla-condado.jpg" },

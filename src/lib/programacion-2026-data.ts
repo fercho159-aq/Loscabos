@@ -246,12 +246,12 @@ export const eventos2026: Evento[] = [
     title: "Panel — The Next Wave: Emerging Filmmakers",
     cardTitle: "The Next Wave — Emerging Filmmakers Panel",
     venue: "Hotel El Ganzo (Rooftop) ubicado en Puerto Los Cabos",
-    credit: "Moderado por Carlos López Estrada",
+    credit: "Moderado por Adolfo Margulis",
     image: "/images/programacion-2026/panel-the-next-wave-teaser.jpg",
     imageAlt: "Fotograma de un cortometraje del panel The Next Wave",
     accent: "#6687C3",
     body: [
-      "Conoce a los 11 cineastas emergentes de América Latina que forman parte de The Next Wave, un programa dedicado a impulsar nuevas voces del cine latinoamericano. En su presentación oficial, descubriremos a los talentos seleccionados y sus perspectivas creativas a través de un encuentro moderado por Carlos López Estrada.",
+      "Conoce a los 11 cineastas emergentes de América Latina que forman parte de The Next Wave, un programa dedicado a impulsar nuevas voces del cine latinoamericano. En su presentación oficial, descubriremos a los talentos seleccionados y sus perspectivas creativas a través de un encuentro moderado por Adolfo Margulis.",
     ],
     presentedBy: [
       {
@@ -267,10 +267,9 @@ export const eventos2026: Evento[] = [
         layout: "bio",
         people: [
           {
-            name: "Carlos López Estrada",
-            image: "/images/programacion-2026/personas/carlos-lopez-estrada.jpg",
-            meta: "Moderador · México",
-            bio: "Cineasta mexicano nominado al Oscar. Dirigió Blindspotting, Summertime y co-dirigió Raya and the Last Dragon, nominada al Oscar. Es fundador de Antigravity Academy, plataforma para cineastas emergentes.",
+            name: "Adolfo Margulis",
+            image: "/images/comunidad/adolfo-margulis.jpg",
+            meta: "Moderador · Director de cine y fotógrafo",
           },
           {
             name: "Martín André",
@@ -541,7 +540,7 @@ export const eventos2026: Evento[] = [
     imageAlt: "Pósters de los cortometrajes Para los contrincantes y Marga en el DF",
     accent: "#960942",
     body: [
-      "¿Cómo logra el cine independiente abrirse camino en la industria internacional? Cinco voces creativas detrás de Para los contrincantes, dirigido por Federico Luis y producido por Elena Fortes, y Marga en el DF, dirigido por Gabriela Ortega y producido por Carlos López Estrada y Stacy Perskie, compartirán sus experiencias tras destacar en el circuito internacional de festivales y emprender campañas rumbo al Óscar.",
+      "¿Cómo logra el cine independiente abrirse camino en la industria internacional? Cuatro voces creativas detrás de Para los contrincantes, dirigido por Federico Luis y producido por Elena Fortes, y Marga en el DF, dirigido por Gabriela Ortega y producido por Carlos López Estrada y Stacy Perskie, compartirán sus experiencias tras destacar en el circuito internacional de festivales y emprender campañas rumbo al Óscar.",
       "Una conversación sobre las alianzas creativas, las estrategias de producción y las conexiones dentro de la industria que permiten a las historias originales alcanzar nuevas audiencias y reconocimiento internacional.",
     ],
     groups: [
@@ -558,11 +557,6 @@ export const eventos2026: Evento[] = [
             name: "Gabriela Ortega",
             image: "/images/programacion-2026/personas/gabriela-ortega.jpg",
             meta: "Directora de “Marga en el DF”",
-          },
-          {
-            name: "Carlos López Estrada",
-            image: "/images/programacion-2026/personas/carlos-lopez-estrada.jpg",
-            meta: "Productor de “Marga en el DF” · Fundador de Antigravity Academy",
           },
           {
             name: "Stacy Perskie",

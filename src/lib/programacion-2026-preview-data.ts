@@ -82,13 +82,13 @@ export const eventos2026: Evento[] = [
     title: "The Next Wave — Emerging Filmmakers Panel",
     date: "Sábado 12 de diciembre",
     venue: "Hotel El Ganzo (Rooftop) ubicado en Puerto Los Cabos",
-    credit: "Moderado por Carlos López Estrada",
+    credit: "Moderado por Adolfo Margulis",
     image: "/images/programacion-2026/panel-the-next-wave.jpg",
     imageAlt: "Panel The Next Wave — Emerging Filmmakers",
     accent: "#6687C3",
     body: [
       "El Festival presenta The Next Wave — Emerging Filmmakers Panel: un panel de cineastas emergentes de América Latina cuyo trabajo define el lenguaje audiovisual de la próxima generación.",
-      "Moderado por Carlos López Estrada, cineasta mexicano nominado al Oscar cuyo debut Blindspotting abrió el Sundance Film Festival 2018, co-director de Raya and the Last Dragon de Disney y fundador de Antigravity Academy, plataforma dedicada a impulsar cineastas emergentes. El panel reúne a diez cineastas emergentes de América Latina con presencia en Sundance, Cannes, Berlín y SXSW.",
+      "Moderado por Adolfo Margulis, director de cine y fotógrafo. El panel reúne a diez cineastas emergentes de América Latina con presencia en Sundance, Cannes, Berlín y SXSW.",
     ],
     presentedBy: [
       {
@@ -104,11 +104,10 @@ export const eventos2026: Evento[] = [
         layout: "bio",
         people: [
           {
-            name: "Carlos López Estrada",
-            image: "/images/programacion-2026/personas/carlos-lopez-estrada.jpg",
-            country: "México",
+            name: "Adolfo Margulis",
+            image: "/images/comunidad/adolfo-margulis.jpg",
             meta: "Moderador",
-            bio: "Moderador. Cineasta mexicano nominado al Oscar. Dirigió Blindspotting, Summertime y co-dirigió Raya and the Last Dragon, nominada al Oscar. Es fundador de Antigravity Academy, plataforma para cineastas emergentes.",
+            bio: "Director de cine y fotógrafo.",
           },
           {
             name: "Martín André",
