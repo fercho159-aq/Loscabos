@@ -540,7 +540,7 @@ export const eventos2026: Evento[] = [
     imageAlt: "Pósters de los cortometrajes Para los contrincantes y Marga en el DF",
     accent: "#960942",
     body: [
-      "¿Cómo logra el cine independiente abrirse camino en la industria internacional? Cuatro voces creativas detrás de Para los contrincantes, dirigido por Federico Luis y producido por Elena Fortes, y Marga en el DF, dirigido por Gabriela Ortega y producido por Carlos López Estrada y Stacy Perskie, compartirán sus experiencias tras destacar en el circuito internacional de festivales y emprender campañas rumbo al Óscar.",
+      "¿Cómo logra el cine independiente abrirse camino en la industria internacional? Cuatro voces creativas detrás de Para los contrincantes, dirigido por Federico Luis y producido por Elena Fortes, y Marga en el DF, dirigido por Gabriela Ortega y producido por Stacy Perskie, compartirán sus experiencias tras destacar en el circuito internacional de festivales y emprender campañas rumbo al Óscar.",
       "Una conversación sobre las alianzas creativas, las estrategias de producción y las conexiones dentro de la industria que permiten a las historias originales alcanzar nuevas audiencias y reconocimiento internacional.",
     ],
     groups: [
