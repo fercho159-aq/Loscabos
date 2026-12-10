@@ -373,8 +373,16 @@ export const agenda2026: AgendaDay[] = [
           location: JW_ANFITEATRO,
         },
         {
+          id: "2026-12-11-sxsw-2027",
+          time: "16:45 – 17:55 hrs",
+          title: plain("SXSW 2027: Un adelanto de la próxima edición | Greg Rosenbaum · Senior Vice President Programming SXSW"),
+          description:
+            "Un adelanto de los planes para SXSW 2027, los primeros anuncios de su programación y una invitación a la comunidad cinematográfica a formar parte de la próxima edición del festival en Austin, Texas",
+          location: JW_ANFITEATRO,
+        },
+        {
           id: "2026-12-11-dj-set",
-          time: "16:45 – 17:30 hrs",
+          time: "17:55 – 18:30 hrs",
           title: plain("DJ Set"),
           location: JW_ANFITEATRO,
         },
