@@ -540,7 +540,7 @@ export const agenda2026: AgendaDay[] = [
           // El "\n\n" final deja un renglón en blanco antes de la sede (pedido de Mafer).
           description:
             "Proyección *La Baja Inspira* en alianza con **Cine Club Documental Los Cabos**\n\n**Surgencia**\nDir. Alejandro Montalvo · México · 2024 · 77´\n\n**My Blue Whale Family**\nDir. Hugh Pearson · México · 2025 · 55´\n\n",
-          location: "Plaza Mijares, San José del Cabo",
+          location: "Casa de Cultura “Prof. Alfredo Green González”, San José del Cabo",
           href: LBI,
         },
       ]),
